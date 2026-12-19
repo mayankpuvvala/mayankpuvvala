@@ -24,7 +24,7 @@ I ship LLM systems end to end: build, put on real traffic, and prove them with m
 ## Selected work
 
 ### Voice / conversational AI
-- **[voice_pipecat](https://github.com/mayankpuvvala/voice_pipecat)** — Hinglish phone receptionist on Pipecat (multi-tenant telephony, tool calling, eval suite). Production calls logged; latency work on the critical path.
+- **[sunayi-voice-agent](https://github.com/mayankpuvvala/sunayi-voice-agent)** — Hinglish phone receptionist on Pipecat (multi-tenant telephony, tool calling, eval suite). Design write-up with measured results and a demo video.
 - **[voice_agents](https://github.com/mayankpuvvala/voice_agents)** — Browser voice receptionist (STT → LLM → TTS) with reservations + owner dashboard.
 - **[personal-voice-bot](https://github.com/mayankpuvvala/personal-voice-bot)** — Portfolio voice assistant that answers from my facts and takes messages.
 
@@ -32,7 +32,7 @@ I ship LLM systems end to end: build, put on real traffic, and prove them with m
 - **[Financial_RAG](https://github.com/mayankpuvvala/Financial_RAG)** — LangGraph agent + Qdrant + RAGAS; verifies dollar figures against SEC XBRL before answering. Live on Railway.
 
 ### Fine-tuning / LLM engineering
-- **[LLM_FineTune_GenAI](https://github.com/mayankpuvvala/LLM_FineTune_GenAI)** — LoRA/QLoRA on T5 and Llama-3.2-3B; custom PyTorch-issues dataset on HF (470+ downloads).
+- **[LLM_FineTune_GenAI](https://github.com/mayankpuvvala/LLM_FineTune_GenAI)** — LoRA/QLoRA on T5 and Llama-3.2-3B; custom PyTorch-issues dataset on HF (570+ downloads).
 
 ### Applied / other
 - **[FDE_Case_Study](https://github.com/mayankpuvvala/FDE_Case_Study)** — Forward-deployed style case study (MMM calendars, validation, LLM-assisted specs).
